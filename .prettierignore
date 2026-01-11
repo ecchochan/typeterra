@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+output/
+*.md
+package-lock.json
+pnpm-lock.yaml
